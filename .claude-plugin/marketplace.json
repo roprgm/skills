@@ -10,15 +10,6 @@
   },
   "plugins": [
     {
-      "name": "full-review",
-      "description": "Review changes with three independent models and prepare a verified pull request",
-      "source": "./",
-      "strict": false,
-      "skills": [
-        "./skills/full-review"
-      ]
-    },
-    {
       "name": "design",
       "description": "Opinionated, dense, neutral design language for React + Tailwind UIs",
       "source": "./",

@@ -1,6 +1,0 @@
-interface:
-  display_name: "Full Review"
-  short_description: "Review, fix and prepare a PR with three models"
-  default_prompt: "Use $full-review to get the current changes ready to merge."
-policy:
-  allow_implicit_invocation: false
