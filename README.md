@@ -46,7 +46,16 @@ mkdir -p ~/.agents/skills/design
 cp skills/design/SKILL.md ~/.agents/skills/design/
 ```
 
-For `full-review`, copy the entire skill folder and invoke it explicitly. You can override the defaults per run with `$full-review attempts=2 min-score=9`.
+For `full-review`, copy only the skill and its invocation policy. Set `dest` to the desired installation directory.
+
+```sh
+dest="$HOME/.agents/skills/full-review"
+mkdir -p "$dest/agents"
+cp skills/full-review/SKILL.md "$dest/"
+cp skills/full-review/agents/openai.yaml "$dest/agents/"
+```
+
+Keep personal `settings.json` files in your user installation. If you create one in a project, add its path to that project's `.gitignore` first. Invoke explicitly with `$full-review` or override defaults per run with `$full-review attempts=2 min-score=9`.
 
 ## License
 
